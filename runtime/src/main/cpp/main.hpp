@@ -21,6 +21,8 @@ private:
 
     void callJavaPostSpecialize();
 
+    void preSpecializeCommon(const char *package_name, const char *process_name);
+
 private:
     zygisk::Api *api = nullptr;
     JNIEnv *env = nullptr;
