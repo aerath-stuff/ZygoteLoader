@@ -4,7 +4,7 @@ project(ZygoteLoader)
 
 set(CMAKE_CXX_STANDARD 17)
 
-set(LINKER_FLAGS "-Wl,--hash-style=both -Wl,-z,max-page-size=16384")
+set(LINKER_FLAGS "-Wl,--hash-style=both -Wl,-z,max-page-size=16384 -nostartfiles")
 set(CXX_FLAGS "-Werror=format -fdata-sections -ffunction-sections -fno-exceptions -fno-rtti -fno-threadsafe-statics")
 
 if (CMAKE_BUILD_TYPE STREQUAL "Debug")
